@@ -91,15 +91,15 @@
     {
       "id": "ps5-linux-loader-main",
       "name": "PS5 Linux Loader (offiziell, main)",
-      "filename": "ps5-linux-loader-main_main-20261114-badfe48.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-linux-loader-main_main-20261114-badfe48.elf",
-      "version": "main-20261114-badfe48",
+      "filename": "ps5-linux-loader-main_main-20261128-14276a7.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-linux-loader-main_main-20261128-14276a7.elf",
+      "version": "main-20261128-14276a7",
       "category": "PS5 Linux",
       "author": "ps5-linux",
       "description": "Automatischer Build des offiziellen ps5-linux-loader aus dem main-Branch (kein offizielles Release, ungetestet). Laut README main: Fat/Slim 3.00-13.60, Pro 11.00-13.60. kstuff/etaHEN muessen aus sein. Braucht Linux-Image auf USB (>=64 GB).",
-      "checksum": "f347de0dacc8adf3f33018ec08d094fbfd32f4d2e676c8331020417c8a8a55f4",
-      "source": "https://github.com/ps5-linux/ps5-linux-loader/commit/badfe48a56629d2e512e3f4e4a177cace333e4b9",
-      "last_update": "2026-11-14"
+      "checksum": "37193de5e13d2c21eb9a00f6cb2b3a13e65eea548ea080ece3d0f362baeb8d52",
+      "source": "https://github.com/ps5-linux/ps5-linux-loader/commit/14276a7bdbd735c3b87dcd80a7deabbf351aa0b3",
+      "last_update": "2026-11-28"
     },
     {
       "id": "ps5-linux-loader-prooffsets",
