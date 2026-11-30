@@ -59,6 +59,8 @@ def main():
     old_path = os.path.join(ROOT, "payloads.json")
     old = {p["id"]: p for p in json.load(open(old_path))["payloads"]} if os.path.exists(old_path) else {}
     out, changes, errors = [], [], []
+    st_path = os.path.join(ROOT, "asset-state.json")
+    astate = json.load(open(st_path)) if os.path.exists(st_path) else {}
     for src in cfg["sources"]:
         sid = src["id"]
         prev = old.get(sid)
@@ -82,7 +84,7 @@ def main():
                 ver, page, date = rel["tag"], rel["page"], rel["date"][:10]
                 fn = f"{safe(sid)}_{safe(ver)}.elf"
                 fpath = os.path.join(PAY, fn)
-                if prev and prev.get("version") == ver and os.path.exists(fpath):
+                if prev and prev.get("version") == ver and os.path.exists(fpath) and astate.get(sid) == aname:
                     data = open(fpath, "rb").read()
                 else:
                     data = get(aurl)
@@ -93,7 +95,9 @@ def main():
                     if data[:4] != b"\x7fELF":
                         raise RuntimeError(f"{aname} ist keine ELF")
                     open(fpath, "wb").write(data)
-                    changes.append(f"{src['name']}: {(prev or {}).get('version', '-')} -> {ver}")
+                    if not (prev and prev.get("version") == ver):
+                        changes.append(f"{src['name']}: {(prev or {}).get('version', '-')} -> {ver}")
+                astate[sid] = aname
             entry = {"id": sid, "name": src["name"], "filename": fn, "url": cfg["base_url"] + fn,
                      "version": ver, "category": src["category"], "author": src["author"],
                      "description": src["description"], "checksum": hashlib.sha256(data).hexdigest()}
@@ -106,6 +110,7 @@ def main():
             errors.append(f"{src['name']}: {e}")
             if prev and os.path.exists(os.path.join(PAY, prev["filename"])):
                 out.append(prev)
+    json.dump(astate, open(st_path, "w"), indent=2, sort_keys=True)
     out.sort(key=lambda p: (p["category"], p["name"]))
     json.dump({"name": cfg["name"], "payloads": out}, open(old_path, "w"), indent=2, ensure_ascii=False)
     open(old_path, "a").write("\n")
