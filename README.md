@@ -14,7 +14,7 @@ https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads.json
 - `sources.json` legt fest, welche Payloads drin sind und woher sie kommen (GitHub- oder Forgejo-Releases, Asset-Muster, Pre-Releases ja/nein).
 - `scripts/update.py` holt das neueste passende Release, prüft den ELF-Header, legt die Datei unter `payloads/` ab und schreibt `payloads.json` mit SHA-256.
 - `scripts/build_main.sh` baut Quellen vom Typ `build` aus dem Upstream-Branch mit dem ps5-payload-sdk, sobald sich der Commit ändert (Stand in `build-state.json`).
-- `.github/workflows/update.yml` läuft alle 6 Stunden, bei Änderungen an `sources.json` und manuell (Actions → „Payloads aktualisieren“ → Run workflow).
+- `.github/workflows/update.yml` läuft alle 3 Stunden, bei Änderungen an `sources.json` und manuell (Actions → „Payloads aktualisieren“ → Run workflow).
 - Ist eine Quelle nicht erreichbar, bleibt der letzte Stand erhalten. Die Vorversion einer Datei bleibt einen Lauf lang liegen, damit gecachte JSONs nicht ins Leere zeigen.
 
 ## Payload hinzufügen
