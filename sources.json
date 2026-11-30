@@ -159,15 +159,37 @@
       "prerelease": true
     },
     {
-      "id": "ps5-mvfg",
-      "name": "PS5 MVFG (Frame Generation)",
       "category": "PS5 Beta",
       "author": "Swordpdf",
-      "description": "Experimentell: injiziert Frame Generation in PS5-Spiele, nur PS5 Pro (Research-Projekt).",
       "type": "github",
       "repo": "Swordpdf/ps5-mvfg",
-      "asset": "\\.elf$",
-      "prerelease": true
+      "prerelease": true,
+      "id": "ps5-mvfg",
+      "name": "PS5 MVFG 120 (Pro, HDR)",
+      "asset": "^mvfg120\\.elf$",
+      "description": "Frame Generation 40->120 fps, PS5 Pro, HDR. Benoetigt eigenes Lossless.dll (Lossless Scaling, nicht enthalten)."
+    },
+    {
+      "category": "PS5 Beta",
+      "author": "Swordpdf",
+      "type": "github",
+      "repo": "Swordpdf/ps5-mvfg",
+      "prerelease": true,
+      "id": "ps5-mvfg-lsfg60",
+      "name": "PS5 MVFG LSFG60 (Pro, SDR)",
+      "asset": "^lsfg60\\.elf$",
+      "description": "Frame Generation 30->60 fps, PS5 Pro, nur SDR. Benoetigt eigenes Lossless.dll (nicht enthalten)."
+    },
+    {
+      "category": "PS5 Beta",
+      "author": "Swordpdf",
+      "type": "github",
+      "repo": "Swordpdf/ps5-mvfg",
+      "prerelease": true,
+      "id": "ps5-mvfg-base",
+      "name": "PS5 MVFG Base PS5 (HDR)",
+      "asset": "^baseps5\\.elf$",
+      "description": "Frame Generation fuer Basis-PS5, HDR. Benoetigt eigenes Lossless.dll und Game-Patch (GPU memory -1 GiB)."
     },
     {
       "id": "bluev",
