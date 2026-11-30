@@ -159,6 +159,17 @@
       "prerelease": true
     },
     {
+      "id": "ps5-mvfg",
+      "name": "PS5 MVFG (Frame Generation)",
+      "category": "PS5 Beta",
+      "author": "Swordpdf",
+      "description": "Experimentell: injiziert Frame Generation in PS5-Spiele, nur PS5 Pro (Research-Projekt).",
+      "type": "github",
+      "repo": "Swordpdf/ps5-mvfg",
+      "asset": "\\.elf$",
+      "prerelease": true
+    },
+    {
       "id": "bluev",
       "name": "BlueV",
       "category": "PS5 Utility",
