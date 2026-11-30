@@ -42,6 +42,7 @@ Eintrag in `sources.json` ergänzen und committen, der Workflow läuft dann auto
 | Elf Arsenal | [soniciso/elf-arsenal](https://git.etawen.dev/soniciso/elf-arsenal) (Forgejo) |
 | Kstuff 1.15 Dr Test | manuell (Test-Build drakmor) |
 | BlueV | [0xZ3n0x/BlueV](https://github.com/0xZ3n0x/BlueV) |
+| Kstuff-NG | [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) |
 | ghost-toothAPI | manuell (Forum-Release StonedModder) |
 
 Rechte und Credits liegen bei den jeweiligen Autoren.

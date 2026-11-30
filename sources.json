@@ -170,6 +170,17 @@
       "prerelease": true
     },
     {
+      "id": "kstuff-ng",
+      "name": "Kstuff-NG",
+      "category": "PS5 Kernel",
+      "author": "EchoStretch",
+      "description": "Kstuff-NG (Nachfolger kstuff-lite): fself/fpkg-Support FW 1.00-13.60, integrierter FPKG-Support 12.00-13.60 (drakmor/AsakuraFuuko). Beta. Nur ein kstuff gleichzeitig laden.",
+      "type": "github",
+      "repo": "EchoStretch/kstuff-ng",
+      "asset": "\\.elf$",
+      "prerelease": true
+    },
+    {
       "id": "kstuff-dr-test",
       "name": "Kstuff 1.15 Dr Test",
       "category": "PS5 Beta",
