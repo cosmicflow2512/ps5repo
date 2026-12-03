@@ -26,41 +26,41 @@
     {
       "id": "ps5-mvfg",
       "name": "PS5 MVFG 120 (Pro, HDR)",
-      "filename": "ps5-mvfg_v0.5.1.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-mvfg_v0.5.1.elf",
-      "version": "v0.5.1",
+      "filename": "ps5-mvfg_v0.8.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-mvfg_v0.8.elf",
+      "version": "v0.8",
       "category": "PS5 Beta",
       "author": "Swordpdf",
       "description": "Frame Generation 40->120 fps, PS5 Pro, HDR. Benoetigt eigenes Lossless.dll (Lossless Scaling, nicht enthalten).",
-      "checksum": "ac23ed82f089f9c3f902a4fc7d4673c0857e3af8662c0bbf483ba8fda1467fb1",
-      "source": "https://github.com/Swordpdf/ps5-mvfg/releases/tag/v0.5.1",
-      "last_update": "2026-12-01"
+      "checksum": "fbe669cff4906a026ff5814d5ba124a5f446883fd61825562731e88d52fbcf2c",
+      "source": "https://github.com/Swordpdf/ps5-mvfg/releases/tag/v0.8",
+      "last_update": "2026-12-02"
     },
     {
       "id": "ps5-mvfg-base",
       "name": "PS5 MVFG Base PS5 (HDR)",
-      "filename": "ps5-mvfg-base_v0.5.1.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-mvfg-base_v0.5.1.elf",
-      "version": "v0.5.1",
+      "filename": "ps5-mvfg-base_v0.8.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-mvfg-base_v0.8.elf",
+      "version": "v0.8",
       "category": "PS5 Beta",
       "author": "Swordpdf",
       "description": "Frame Generation fuer Basis-PS5, HDR. Benoetigt eigenes Lossless.dll und Game-Patch (GPU memory -1 GiB).",
-      "checksum": "90a4e312996ae111372922bb123bf80767a9f5fceaee9591574d7103416a7195",
-      "source": "https://github.com/Swordpdf/ps5-mvfg/releases/tag/v0.5.1",
-      "last_update": "2026-12-01"
+      "checksum": "ef8ab11672fcea4b09a0cbfb22f6415a7c56b5f522b68cb0687a2b2609487796",
+      "source": "https://github.com/Swordpdf/ps5-mvfg/releases/tag/v0.8",
+      "last_update": "2026-12-02"
     },
     {
       "id": "ps5-mvfg-lsfg60",
       "name": "PS5 MVFG LSFG60 (Pro, SDR)",
-      "filename": "ps5-mvfg-lsfg60_v0.5.1.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-mvfg-lsfg60_v0.5.1.elf",
-      "version": "v0.5.1",
+      "filename": "ps5-mvfg-lsfg60_v0.8.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-mvfg-lsfg60_v0.8.elf",
+      "version": "v0.8",
       "category": "PS5 Beta",
       "author": "Swordpdf",
       "description": "Frame Generation 30->60 fps, PS5 Pro, nur SDR. Benoetigt eigenes Lossless.dll (nicht enthalten).",
-      "checksum": "208d7e27bf6371ffa53d19e72d0a6343e8e2fcfb2221630bf1ed52eae5f7eeb3",
-      "source": "https://github.com/Swordpdf/ps5-mvfg/releases/tag/v0.5.1",
-      "last_update": "2026-12-01"
+      "checksum": "2e52a653672dc01b46bdb2a669976b63142bced641b30028666a25a9d1dedcc3",
+      "source": "https://github.com/Swordpdf/ps5-mvfg/releases/tag/v0.8",
+      "last_update": "2026-12-02"
     },
     {
       "id": "nanodns",
@@ -167,15 +167,15 @@
     {
       "id": "bazzite-bootc-loader",
       "name": "PS5 Linux Loader (ps5-bazzite-deck)",
-      "filename": "bazzite-bootc-loader_v3.4.2.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/bazzite-bootc-loader_v3.4.2.elf",
-      "version": "v3.4.2",
+      "filename": "bazzite-bootc-loader_v3.4.3.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/bazzite-bootc-loader_v3.4.3.elf",
+      "version": "v3.4.3",
       "category": "PS5 Linux",
       "author": "VivaLaVent",
       "description": "bazzite-bootc-loader aus VivaLaVent/ps5-bazzite-deck: soniciso1-Loader (gepinnter Commit) + eigene Patches (Viola/WLAN/BT-Dumps direkt in die initrd, Boot-Dateien auch aus /data/PS5/Linux, BT-Pairing-Export). Neuestes Release inkl. Pre-Releases. Passend zu den ps5-bazzite-deck-Images.",
       "checksum": "77f7a6c2c8ced3328694ab82f8fe6502f4115a527dd6007e4c858771b613a2d4",
-      "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/tag/v3.4.2",
-      "last_update": "2026-12-01"
+      "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/tag/v3.4.3",
+      "last_update": "2026-12-02"
     },
     {
       "id": "pkg-manager",
