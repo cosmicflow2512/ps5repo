@@ -26,15 +26,15 @@
     {
       "id": "ps5-mvfg",
       "name": "PS5 MVFG 120 (Pro, HDR)",
-      "filename": "ps5-mvfg_v0.8.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-mvfg_v0.8.elf",
-      "version": "v0.8",
+      "filename": "ps5-mvfg_v0.9.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-mvfg_v0.9.elf",
+      "version": "v0.9",
       "category": "PS5 Beta",
       "author": "Swordpdf",
       "description": "Frame Generation 40->120 fps, PS5 Pro, HDR. Benoetigt eigenes Lossless.dll (Lossless Scaling, nicht enthalten).",
-      "checksum": "fbe669cff4906a026ff5814d5ba124a5f446883fd61825562731e88d52fbcf2c",
-      "source": "https://github.com/Swordpdf/ps5-mvfg/releases/tag/v0.8",
-      "last_update": "2026-12-02"
+      "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
+      "source": "https://github.com/Swordpdf/ps5-mvfg/releases/tag/v0.9",
+      "last_update": "2026-12-04"
     },
     {
       "id": "ps5-mvfg-base",
@@ -104,15 +104,15 @@
     {
       "id": "kstuff-ng",
       "name": "Kstuff-NG",
-      "filename": "kstuff-ng_v1.03.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/kstuff-ng_v1.03.elf",
-      "version": "v1.03",
+      "filename": "kstuff-ng_v1.04.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/kstuff-ng_v1.04.elf",
+      "version": "v1.04",
       "category": "PS5 Kernel",
       "author": "EchoStretch",
       "description": "Kstuff-NG (Nachfolger kstuff-lite): fself/fpkg-Support FW 1.00-13.60, integrierter FPKG-Support 12.00-13.60 (drakmor/AsakuraFuuko). Beta. Nur ein kstuff gleichzeitig laden.",
-      "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701",
-      "source": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.03",
-      "last_update": "2026-12-03"
+      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.04",
+      "last_update": "2026-12-04"
     },
     {
       "id": "ps5-linux-loader-soniciso",
