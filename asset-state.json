@@ -10,7 +10,7 @@
   "ps5-mvfg": "mvfg120.elf",
   "ps5-mvfg-base": "baseps5.elf",
   "ps5-mvfg-lsfg60": "lsfg60.elf",
-  "ps5-web-file-manager": "web-file-mgr-v1.15.elf",
+  "ps5-web-file-manager": "web-file-mgr-v1.15b.elf",
   "shadowmountplus": "shadowmountplus.elf",
   "webkit-autoloader-installer": "webkit-autoloader-installer_v0.8.4.elf"
 }
