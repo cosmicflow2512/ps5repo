@@ -1,5 +1,5 @@
 {
-  "bazzite-bootc-loader": "bazzite-bootc-loader-v3.4.5.elf",
+  "bazzite-bootc-loader": "bazzite-bootc-loader-v3.4.9.elf",
   "bluev": "bluev.elf",
   "ftpsrv": "ftpsrv-ps5.elf",
   "ftpsrv-drakmor": "ftpsrv-ps5.elf",
@@ -10,7 +10,7 @@
   "ps5-mvfg": "mvfg120.elf",
   "ps5-mvfg-base": "baseps5.elf",
   "ps5-mvfg-lsfg60": "lsfg60.elf",
-  "ps5-web-file-manager": "web-file-mgr-v1.15b.elf",
+  "ps5-web-file-manager": "web-file-mgr-v1.16.elf",
   "shadowmountplus": "shadowmountplus.elf",
   "webkit-autoloader-installer": "webkit-autoloader-installer_v0.9.0.elf"
 }
