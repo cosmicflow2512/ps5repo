@@ -164,32 +164,21 @@
       "type": "github",
       "repo": "Swordpdf/ps5-mvfg",
       "prerelease": true,
+      "id": "ps5-mvfg-auto",
+      "name": "PS5 MVFG 120 Auto-Launcher",
+      "asset": "^auto-mvfg120\\.elf$",
+      "description": "Empfohlene Variante: Auto-Launcher fuer MVFG 120, PS5 und PS5 Pro. Nicht zusammen mit 'PS5 MVFG 120' starten."
+    },
+    {
+      "category": "PS5 Beta",
+      "author": "Swordpdf",
+      "type": "github",
+      "repo": "Swordpdf/ps5-mvfg",
+      "prerelease": true,
       "id": "ps5-mvfg",
-      "name": "PS5 MVFG 120 (Pro, HDR)",
+      "name": "PS5 MVFG 120",
       "asset": "^mvfg120\\.elf$",
-      "description": "Frame Generation 40->120 fps, PS5 Pro, HDR. Benoetigt eigenes Lossless.dll (Lossless Scaling, nicht enthalten)."
-    },
-    {
-      "category": "PS5 Beta",
-      "author": "Swordpdf",
-      "type": "github",
-      "repo": "Swordpdf/ps5-mvfg",
-      "prerelease": true,
-      "id": "ps5-mvfg-lsfg60",
-      "name": "PS5 MVFG LSFG60 (Pro, SDR)",
-      "asset": "^lsfg60\\.elf$",
-      "description": "Frame Generation 30->60 fps, PS5 Pro, nur SDR. Benoetigt eigenes Lossless.dll (nicht enthalten)."
-    },
-    {
-      "category": "PS5 Beta",
-      "author": "Swordpdf",
-      "type": "github",
-      "repo": "Swordpdf/ps5-mvfg",
-      "prerelease": true,
-      "id": "ps5-mvfg-base",
-      "name": "PS5 MVFG Base PS5 (HDR)",
-      "asset": "^baseps5\\.elf$",
-      "description": "Frame Generation fuer Basis-PS5, HDR. Benoetigt eigenes Lossless.dll und Game-Patch (GPU memory -1 GiB)."
+      "description": "Frame Generation (40/60->120, 30->60, FSR3/LSFG/MOTION), eine Datei fuer PS5 und PS5 Pro, Einzelstart. Einstellungen /data/ps5-fg/settings.txt."
     },
     {
       "id": "bluev",
