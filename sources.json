@@ -59,6 +59,17 @@
       "prerelease": true
     },
     {
+      "id": "prosperosunshine",
+      "name": "ProsperoSunshine",
+      "category": "PS5 Streaming",
+      "author": "Darkatek7",
+      "description": "Sunshine-kompatibler Moonlight-Streaming-Host (Video, Audio, Controller, Maus/Tastatur). State in /data/prosperosunshine/. Nicht doppelt mit der PPSA47989-App starten.",
+      "type": "github",
+      "repo": "Darkatek7/ProsperoSunshine",
+      "asset": "^prospero_sunshine\\.elf$",
+      "prerelease": false
+    },
+    {
       "id": "garlic-savemgr",
       "name": "garlic-savemgr",
       "category": "PS5 Saves",
