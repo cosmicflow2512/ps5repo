@@ -154,15 +154,15 @@
     {
       "id": "bazzite-bootc-loader",
       "name": "PS5 Linux Loader (ps5-bazzite-deck)",
-      "filename": "bazzite-bootc-loader_v3.5.4.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/bazzite-bootc-loader_v3.5.4.elf",
-      "version": "v3.5.4",
+      "filename": "bazzite-bootc-loader_v3.5.6.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/bazzite-bootc-loader_v3.5.6.elf",
+      "version": "v3.5.6",
       "category": "PS5 Linux",
       "author": "VivaLaVent",
       "description": "bazzite-bootc-loader aus VivaLaVent/ps5-bazzite-deck: soniciso1-Loader (gepinnter Commit) + eigene Patches (Viola/WLAN/BT-Dumps direkt in die initrd, Boot-Dateien auch aus /data/PS5/Linux, BT-Pairing-Export). Neuestes Release inkl. Pre-Releases. Passend zu den ps5-bazzite-deck-Images.",
       "checksum": "8af2cae7b106f715aad971796f61a8afb36eb8239cc041166ae8cc6bf94d8fcf",
-      "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/tag/v3.5.4",
-      "last_update": "2026-12-13"
+      "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/tag/v3.5.6",
+      "last_update": "2026-12-14"
     },
     {
       "id": "pkg-manager",
@@ -215,6 +215,19 @@
       "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32",
       "source": "https://github.com/drakmor/ftpsrv/releases/tag/1.16-ng-stable",
       "last_update": "2026-09-20"
+    },
+    {
+      "id": "prosperosunshine",
+      "name": "ProsperoSunshine",
+      "filename": "prosperosunshine_v0.9.4.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/prosperosunshine_v0.9.4.elf",
+      "version": "v0.9.4",
+      "category": "PS5 Streaming",
+      "author": "Darkatek7",
+      "description": "Sunshine-kompatibler Moonlight-Streaming-Host (Video, Audio, Controller, Maus/Tastatur). State in /data/prosperosunshine/. Nicht doppelt mit der PPSA47989-App starten.",
+      "checksum": "03e2de13b59fb7f845e3344e90757a96df6dc851b7261eb952dfcb0166807bfa",
+      "source": "https://github.com/Darkatek7/ProsperoSunshine/releases/tag/v0.9.4",
+      "last_update": "2026-12-12"
     },
     {
       "id": "bluev",
