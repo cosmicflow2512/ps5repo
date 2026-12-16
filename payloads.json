@@ -91,15 +91,15 @@
     {
       "id": "kstuff-ng",
       "name": "Kstuff-NG",
-      "filename": "kstuff-ng_v1.04.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/kstuff-ng_v1.04.elf",
-      "version": "v1.04",
+      "filename": "kstuff-ng_v1.05.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/kstuff-ng_v1.05.elf",
+      "version": "v1.05",
       "category": "PS5 Kernel",
       "author": "EchoStretch",
       "description": "Kstuff-NG (Nachfolger kstuff-lite): fself/fpkg-Support FW 1.00-13.60, integrierter FPKG-Support 12.00-13.60 (drakmor/AsakuraFuuko). Beta. Nur ein kstuff gleichzeitig laden.",
-      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
-      "source": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.04",
-      "last_update": "2026-12-04"
+      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.05",
+      "last_update": "2026-12-16"
     },
     {
       "id": "ps5-linux-loader-soniciso",
