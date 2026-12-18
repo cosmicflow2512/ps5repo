@@ -14,5 +14,6 @@
   "ps5-mvfg-lsfg60": "lsfg60.elf",
   "ps5-web-file-manager": "web-file-mgr-v1.17.elf",
   "shadowmountplus": "shadowmountplus.elf",
+  "tabshifter": "TabShifter.elf",
   "webkit-autoloader-installer": "webkit-autoloader-installer_v0.9.0.elf"
 }

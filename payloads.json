@@ -256,6 +256,19 @@
       "last_update": "2026-09-23"
     },
     {
+      "id": "tabshifter",
+      "name": "PS5 TabShifter",
+      "filename": "tabshifter_v1.4.0.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/tabshifter_v1.4.0.elf",
+      "version": "v1.4.0",
+      "category": "PS5 Utility",
+      "author": "xvvulcanvx",
+      "description": "Apps zwischen Spiele- und Medien-Tab verschieben, PSN-Standard-Apps ausblenden, Padlocks fixen. Web-UI Port 9095, legt beim ersten Start DB-Backups und eine TS-Kachel an. FW 5.00-13.60.",
+      "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
+      "source": "https://github.com/xvvulcanvx/PS5-TabShifter/releases/tag/v1.4.0",
+      "last_update": "2026-11-13"
+    },
+    {
       "id": "ghost-toothapi",
       "name": "ghost-toothAPI",
       "filename": "ghost-toothAPI.elf",
