@@ -104,6 +104,17 @@
       "prerelease": false
     },
     {
+      "id": "tabshifter",
+      "name": "PS5 TabShifter",
+      "category": "PS5 Utility",
+      "author": "xvvulcanvx",
+      "description": "Apps zwischen Spiele- und Medien-Tab verschieben, PSN-Standard-Apps ausblenden, Padlocks fixen. Web-UI Port 9095, legt beim ersten Start DB-Backups und eine TS-Kachel an. FW 5.00-13.60.",
+      "type": "github",
+      "repo": "xvvulcanvx/PS5-TabShifter",
+      "asset": "^TabShifter\\.elf$",
+      "prerelease": true
+    },
+    {
       "id": "bazzite-bootc-loader",
       "name": "PS5 Linux Loader (ps5-bazzite-deck)",
       "category": "PS5 Linux",

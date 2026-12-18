@@ -43,6 +43,7 @@ Eintrag in `sources.json` ergänzen und committen, der Workflow läuft dann auto
 | Kstuff 1.15 Dr Test | manuell (Test-Build drakmor) |
 | PS5 MVFG | [Swordpdf/ps5-mvfg](https://github.com/Swordpdf/ps5-mvfg) |
 | ProsperoSunshine | [Darkatek7/ProsperoSunshine](https://github.com/Darkatek7/ProsperoSunshine) |
+| PS5 TabShifter | [xvvulcanvx/PS5-TabShifter](https://github.com/xvvulcanvx/PS5-TabShifter) |
 | BlueV | [0xZ3n0x/BlueV](https://github.com/0xZ3n0x/BlueV) |
 | Kstuff-NG | [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) |
 | ghost-toothAPI | manuell (Forum-Release StonedModder) |
