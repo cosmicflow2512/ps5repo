@@ -184,23 +184,23 @@
       "category": "PS5 Beta",
       "author": "Swordpdf",
       "type": "github",
-      "repo": "Swordpdf/ps5-mvfg",
+      "repo": "Swordpdf/ps5-fgng",
       "prerelease": true,
-      "id": "ps5-mvfg-auto",
-      "name": "PS5 MVFG 120 Auto-Launcher",
-      "asset": "^auto-mvfg120\\.elf$",
-      "description": "Empfohlene Variante: Auto-Launcher fuer MVFG 120, PS5 und PS5 Pro. Nicht zusammen mit 'PS5 MVFG 120' starten."
+      "id": "ps5-fgng",
+      "name": "PS5 FGNG (Frame Generation)",
+      "asset": "^ps5-fg-ng-[0-9.]+\\.elf$",
+      "description": "Nachfolger von ps5-mvfg: Frame Generation MOTION/FSR3, PS5 und PS5 Pro. Menue: Pause > Settings > FGNG Settings. Nicht zusammen mit ps5-mvfg oder der LSFG4-Variante."
     },
     {
       "category": "PS5 Beta",
       "author": "Swordpdf",
       "type": "github",
-      "repo": "Swordpdf/ps5-mvfg",
+      "repo": "Swordpdf/ps5-fgng",
       "prerelease": true,
-      "id": "ps5-mvfg",
-      "name": "PS5 MVFG 120",
-      "asset": "^mvfg120\\.elf$",
-      "description": "Frame Generation (40/60->120, 30->60, FSR3/LSFG/MOTION), eine Datei fuer PS5 und PS5 Pro, Einzelstart. Einstellungen /data/ps5-fg/settings.txt."
+      "id": "ps5-fgng-lsfg4",
+      "name": "PS5 FGNG LSFG4",
+      "asset": "^ps5-fg-ng-[0-9.]+-lsfg4\\.elf$",
+      "description": "FGNG mit Lossless Scaling LSFG 4.0 statt MOTION, nur 4K-Ausgabe. Benoetigt selbst erstelltes Pack /data/ps5-fg-ng/lsfg4.ngp (Kit im Release)."
     },
     {
       "id": "bluev",
