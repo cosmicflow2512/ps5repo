@@ -24,30 +24,30 @@
       "checksum": "2acac07e93192856f15cf9dcac645c821ea20c9d2a75438ebcfd988f739828be"
     },
     {
-      "id": "ps5-mvfg",
-      "name": "PS5 MVFG 120",
-      "filename": "ps5-mvfg_v0.9.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-mvfg_v0.9.elf",
-      "version": "v0.9",
+      "id": "ps5-fgng",
+      "name": "PS5 FGNG (Frame Generation)",
+      "filename": "ps5-fgng_v1.0.0.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-fgng_v1.0.0.elf",
+      "version": "v1.0.0",
       "category": "PS5 Beta",
       "author": "Swordpdf",
-      "description": "Frame Generation (40/60->120, 30->60, FSR3/LSFG/MOTION), eine Datei fuer PS5 und PS5 Pro, Einzelstart. Einstellungen /data/ps5-fg/settings.txt.",
-      "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
-      "source": "https://github.com/Swordpdf/ps5-mvfg/releases/tag/v0.9",
-      "last_update": "2026-12-04"
+      "description": "Nachfolger von ps5-mvfg: Frame Generation MOTION/FSR3, PS5 und PS5 Pro. Menue: Pause > Settings > FGNG Settings. Nicht zusammen mit ps5-mvfg oder der LSFG4-Variante.",
+      "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases/tag/v1.0.0",
+      "last_update": "2026-12-19"
     },
     {
-      "id": "ps5-mvfg-auto",
-      "name": "PS5 MVFG 120 Auto-Launcher",
-      "filename": "ps5-mvfg-auto_v0.9.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-mvfg-auto_v0.9.elf",
-      "version": "v0.9",
+      "id": "ps5-fgng-lsfg4",
+      "name": "PS5 FGNG LSFG4",
+      "filename": "ps5-fgng-lsfg4_v1.0.0.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-fgng-lsfg4_v1.0.0.elf",
+      "version": "v1.0.0",
       "category": "PS5 Beta",
       "author": "Swordpdf",
-      "description": "Empfohlene Variante: Auto-Launcher fuer MVFG 120, PS5 und PS5 Pro. Nicht zusammen mit 'PS5 MVFG 120' starten.",
-      "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
-      "source": "https://github.com/Swordpdf/ps5-mvfg/releases/tag/v0.9",
-      "last_update": "2026-12-04"
+      "description": "FGNG mit Lossless Scaling LSFG 4.0 statt MOTION, nur 4K-Ausgabe. Benoetigt selbst erstelltes Pack /data/ps5-fg-ng/lsfg4.ngp (Kit im Release).",
+      "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases/tag/v1.0.0",
+      "last_update": "2026-12-19"
     },
     {
       "id": "nanodns",
