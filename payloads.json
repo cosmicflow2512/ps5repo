@@ -154,14 +154,14 @@
     {
       "id": "bazzite-bootc-loader",
       "name": "PS5 Linux Loader (ps5-bazzite-deck)",
-      "filename": "bazzite-bootc-loader_v3.5.15.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/bazzite-bootc-loader_v3.5.15.elf",
-      "version": "v3.5.15",
+      "filename": "bazzite-bootc-loader_v3.5.16.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/bazzite-bootc-loader_v3.5.16.elf",
+      "version": "v3.5.16",
       "category": "PS5 Linux",
       "author": "VivaLaVent",
       "description": "bazzite-bootc-loader aus VivaLaVent/ps5-bazzite-deck: soniciso1-Loader (gepinnter Commit) + eigene Patches (Viola/WLAN/BT-Dumps direkt in die initrd, Boot-Dateien auch aus /data/PS5/Linux, BT-Pairing-Export). Neuestes Release inkl. Pre-Releases. Passend zu den ps5-bazzite-deck-Images.",
       "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99",
-      "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/tag/v3.5.15",
+      "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/tag/v3.5.16",
       "last_update": "2026-12-20"
     },
     {
