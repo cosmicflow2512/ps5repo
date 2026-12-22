@@ -180,15 +180,15 @@
     {
       "id": "garlic-savemgr",
       "name": "garlic-savemgr",
-      "filename": "garlic-savemgr_v2.0.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/garlic-savemgr_v2.0.elf",
-      "version": "v2.0",
+      "filename": "garlic-savemgr_v2.0.2.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/garlic-savemgr_v2.0.2.elf",
+      "version": "v2.0.2",
       "category": "PS5 Saves",
       "author": "earthonion",
       "description": "Save-Manager (Decrypt/Encrypt/Export), Web-UI http://<PS5-IP>:8082",
-      "checksum": "805902a1ef3d54854850518b11602e0ab973192e0338fc30b28a3a9e4aae5be6",
-      "source": "https://git.etawen.dev/earthonion/garlic-savemgr/releases/tag/v2.0",
-      "last_update": "2026-11-20"
+      "checksum": "5d7cc7ecc660554e283732c8f40cfd55a03757470f629dd694fe08261b45c80c",
+      "source": "https://git.etawen.dev/earthonion/garlic-savemgr/releases/tag/v2.0.2",
+      "last_update": "2026-11-27"
     },
     {
       "id": "ftpsrv",
