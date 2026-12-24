@@ -104,6 +104,17 @@
       "prerelease": false
     },
     {
+      "id": "recompstore-installer",
+      "name": "RecompStore Installer",
+      "category": "PS5 Utility",
+      "author": "elripalda",
+      "description": "Installiert/aktualisiert die RecompStore-App (PPSA92000) nach /data/homebrew; Homebrew-Store fuer Recomp-Ports, Emulatoren, Apps. Einmalig starten, nicht in Autoload. Benoetigt kstuff + ShadowMountPlus >= 1.7 Beta 5.",
+      "type": "github",
+      "repo": "elripalda/RecompStore",
+      "asset": "^RecompStore-Installer\\.elf$",
+      "prerelease": false
+    },
+    {
       "id": "tabshifter",
       "name": "PS5 TabShifter",
       "category": "PS5 Utility",
