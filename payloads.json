@@ -78,14 +78,14 @@
     {
       "id": "shadowmountplus",
       "name": "ShadowMountPlus",
-      "filename": "shadowmountplus_1.7beta14.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/shadowmountplus_1.7beta14.elf",
-      "version": "1.7beta14",
+      "filename": "shadowmountplus_1.17beta13b.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/shadowmountplus_1.17beta13b.elf",
+      "version": "1.17beta13b",
       "category": "PS5 Game Dump",
       "author": "drakmor",
       "description": "Game-/Image-Mounting. Web-UI Port 10101, Config /data/shadowmount/config.ini",
-      "checksum": "e357706122adfc71a1d52cd320393831b2498fa4d6c5693538fde20cd64ea1de",
-      "source": "https://github.com/drakmor/ShadowMountPlus/releases/tag/1.7beta14",
+      "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
+      "source": "https://github.com/drakmor/ShadowMountPlus/releases/tag/1.17beta13b",
       "last_update": "2026-12-23"
     },
     {
@@ -154,14 +154,14 @@
     {
       "id": "bazzite-bootc-loader",
       "name": "PS5 Linux Loader (ps5-bazzite-deck)",
-      "filename": "bazzite-bootc-loader_v3.5.20.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/bazzite-bootc-loader_v3.5.20.elf",
-      "version": "v3.5.20",
+      "filename": "bazzite-bootc-loader_v3.5.21.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/bazzite-bootc-loader_v3.5.21.elf",
+      "version": "v3.5.21",
       "category": "PS5 Linux",
       "author": "VivaLaVent",
       "description": "bazzite-bootc-loader aus VivaLaVent/ps5-bazzite-deck: soniciso1-Loader (gepinnter Commit) + eigene Patches (Viola/WLAN/BT-Dumps direkt in die initrd, Boot-Dateien auch aus /data/PS5/Linux, BT-Pairing-Export). Neuestes Release inkl. Pre-Releases. Passend zu den ps5-bazzite-deck-Images.",
       "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99",
-      "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/tag/v3.5.20",
+      "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/tag/v3.5.21",
       "last_update": "2026-12-23"
     },
     {
