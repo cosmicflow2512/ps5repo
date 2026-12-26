@@ -271,14 +271,14 @@
     {
       "id": "recompstore-installer",
       "name": "RecompStore Installer",
-      "filename": "recompstore-installer_v4.0.1.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/recompstore-installer_v4.0.1.elf",
-      "version": "v4.0.1",
+      "filename": "recompstore-installer_v4.0.2.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/recompstore-installer_v4.0.2.elf",
+      "version": "v4.0.2",
       "category": "PS5 Utility",
       "author": "elripalda",
       "description": "Installiert/aktualisiert die RecompStore-App (PPSA92000) nach /data/homebrew; Homebrew-Store fuer Recomp-Ports, Emulatoren, Apps. Einmalig starten, nicht in Autoload. Benoetigt kstuff + ShadowMountPlus >= 1.7 Beta 5.",
-      "checksum": "d08a3375eff2996525dc0ab89a21bee605d479c640d9a3780998a91d995c9a09",
-      "source": "https://github.com/elripalda/RecompStore/releases/tag/v4.0.1",
+      "checksum": "51e4b18cd0f1de0cb9466484c1254b73b4070dca1866a7e36338632ddf006756",
+      "source": "https://github.com/elripalda/RecompStore/releases/tag/v4.0.2",
       "last_update": "2026-12-26"
     },
     {
