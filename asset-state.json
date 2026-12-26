@@ -17,6 +17,7 @@
   "ps5-mvfg-base": "baseps5.elf",
   "ps5-mvfg-lsfg60": "lsfg60.elf",
   "ps5-web-file-manager": "web-file-mgr-v1.18.elf",
+  "ps5upload": "ps5upload-14.0.10.elf",
   "recompstore-installer": "RecompStore-Installer.elf",
   "shadowmountplus": "shadowmountplus.elf",
   "tabshifter": "TabShifter.elf",
