@@ -45,7 +45,6 @@ Eintrag in `sources.json` ergänzen und committen, der Workflow läuft dann auto
 | ProsperoSunshine | [Darkatek7/ProsperoSunshine](https://github.com/Darkatek7/ProsperoSunshine) |
 | PS5 TabShifter | [xvvulcanvx/PS5-TabShifter](https://github.com/xvvulcanvx/PS5-TabShifter) |
 | RecompStore Installer | [elripalda/RecompStore](https://github.com/elripalda/RecompStore) |
-| PS5Upload Helper | [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) |
 | BlueV | [0xZ3n0x/BlueV](https://github.com/0xZ3n0x/BlueV) |
 | Kstuff-NG | [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) |
 | ghost-toothAPI | manuell (Forum-Release StonedModder) |
