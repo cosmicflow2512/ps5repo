@@ -104,6 +104,17 @@
       "prerelease": false
     },
     {
+      "id": "ps5upload",
+      "name": "PS5Upload Helper",
+      "category": "PS5 Utility",
+      "author": "phantomptr",
+      "description": "Helper fuer die PS5Upload-App (PC/Handy/Browser/Docker): Uploads, PKG-Install, Spieleverwaltung, Saves, Streaming. Port 9120.",
+      "type": "github",
+      "repo": "phantomptr/ps5upload",
+      "asset": "^ps5upload-[0-9.]+\\.elf$",
+      "prerelease": false
+    },
+    {
       "id": "recompstore-installer",
       "name": "RecompStore Installer",
       "category": "PS5 Utility",
