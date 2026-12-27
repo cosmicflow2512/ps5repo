@@ -271,14 +271,14 @@
     {
       "id": "ps5upload",
       "name": "PS5Upload Helper",
-      "filename": "ps5upload_v14.0.11.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5upload_v14.0.11.elf",
-      "version": "v14.0.11",
+      "filename": "ps5upload_v14.0.12.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5upload_v14.0.12.elf",
+      "version": "v14.0.12",
       "category": "PS5 Utility",
       "author": "phantomptr",
       "description": "Helper fuer die PS5Upload-App (PC/Handy/Browser/Docker): Uploads, PKG-Install, Spieleverwaltung, Saves, Streaming. Port 9120.",
-      "checksum": "f063c1cc27828f96709243bce369d3c1544353b52f1ad978627dd5fe48f42faa",
-      "source": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.11",
+      "checksum": "34c3b4b24d40cd1c860e084beec76d2823a8bd8798f58f95ce3eeb631661931b",
+      "source": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.12",
       "last_update": "2026-12-27"
     },
     {
