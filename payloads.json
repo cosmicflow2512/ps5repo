@@ -97,7 +97,7 @@
       "category": "PS5 Kernel",
       "author": "EchoStretch",
       "description": "Kstuff-NG (Nachfolger kstuff-lite): fself/fpkg-Support FW 1.00-13.60, integrierter FPKG-Support 12.00-13.60 (drakmor/AsakuraFuuko). Beta. Nur ein kstuff gleichzeitig laden.",
-      "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
+      "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.06",
       "last_update": "2026-12-26"
     },
@@ -117,28 +117,28 @@
     {
       "id": "ps5-linux-loader",
       "name": "PS5 Linux Loader (offiziell)",
-      "filename": "ps5-linux-loader_v2.5.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-linux-loader_v2.5.elf",
-      "version": "v2.5",
+      "filename": "ps5-linux-loader_v2.6.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-linux-loader_v2.6.elf",
+      "version": "v2.6",
       "category": "PS5 Linux",
       "author": "ps5-linux",
       "description": "Offizieller ps5-linux-loader. Stand Release beachten: v2.5 deckt nur 3.00-7.61 ab; 11.xx/12.xx/13.xx und Pro sind bisher nur im main-Branch. kstuff/etaHEN muessen aus sein. Braucht Linux-Image auf USB (>=64 GB).",
-      "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
-      "source": "https://github.com/ps5-linux/ps5-linux-loader/releases/tag/v2.5",
-      "last_update": "2026-09-05"
+      "checksum": "914e5a52c95953eb760b468b4880bd58dfa81dbd3a619fdad16097ffc0cb4d36",
+      "source": "https://github.com/ps5-linux/ps5-linux-loader/releases/tag/v2.6",
+      "last_update": "2026-12-28"
     },
     {
       "id": "ps5-linux-loader-main",
       "name": "PS5 Linux Loader (offiziell, main)",
-      "filename": "ps5-linux-loader-main_main-20261128-14276a7.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-linux-loader-main_main-20261128-14276a7.elf",
-      "version": "main-20261128-14276a7",
+      "filename": "ps5-linux-loader-main_main-20261227-1893330.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-linux-loader-main_main-20261227-1893330.elf",
+      "version": "main-20261227-1893330",
       "category": "PS5 Linux",
       "author": "ps5-linux",
       "description": "Automatischer Build des offiziellen ps5-linux-loader aus dem main-Branch (kein offizielles Release, ungetestet). Laut README main: Fat/Slim 3.00-13.60, Pro 11.00-13.60. kstuff/etaHEN muessen aus sein. Braucht Linux-Image auf USB (>=64 GB).",
-      "checksum": "37193de5e13d2c21eb9a00f6cb2b3a13e65eea548ea080ece3d0f362baeb8d52",
-      "source": "https://github.com/ps5-linux/ps5-linux-loader/commit/14276a7bdbd735c3b87dcd80a7deabbf351aa0b3",
-      "last_update": "2026-11-28"
+      "checksum": "56d60f6274dee95b713d3066afed75aa37a3d9d954f4fae4da316d207785f196",
+      "source": "https://github.com/ps5-linux/ps5-linux-loader/commit/18933307a0ef7a1c8f3f667532083c61adf0f0e1",
+      "last_update": "2026-12-27"
     },
     {
       "id": "ps5-linux-loader-prooffsets",
@@ -271,15 +271,15 @@
     {
       "id": "ps5upload",
       "name": "PS5Upload Helper",
-      "filename": "ps5upload_v14.0.13.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5upload_v14.0.13.elf",
-      "version": "v14.0.13",
+      "filename": "ps5upload_v14.0.14.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5upload_v14.0.14.elf",
+      "version": "v14.0.14",
       "category": "PS5 Utility",
       "author": "phantomptr",
       "description": "Helper fuer die PS5Upload-App (PC/Handy/Browser/Docker): Uploads, PKG-Install, Spieleverwaltung, Saves, Streaming. Port 9120.",
-      "checksum": "734e4ad7fc15947116be39bf88bbf69c24166577e6532a0a02330e647219985e",
-      "source": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.13",
-      "last_update": "2026-12-27"
+      "checksum": "2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f",
+      "source": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.14",
+      "last_update": "2026-12-28"
     },
     {
       "id": "recompstore-installer",
