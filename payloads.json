@@ -102,6 +102,17 @@
       "last_update": "2026-12-26"
     },
     {
+      "id": "kstuff-ng-1.05",
+      "name": "Kstuff-NG 1.05 (stabil, fest)",
+      "filename": "kstuff-ng-1.05.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/kstuff-ng-1.05.elf",
+      "version": "v1.05",
+      "category": "PS5 Kernel",
+      "author": "EchoStretch",
+      "description": "Feste Version v1.05 zum Zurueckwechseln, falls v1.06 Probleme macht. FW 13.60 und darunter. Wird nicht automatisch aktualisiert. Nur ein kstuff gleichzeitig laden.",
+      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf"
+    },
+    {
       "id": "ps5-linux-loader-soniciso",
       "name": "PS5 Linux Loader (SonicIso)",
       "filename": "ps5-linux-loader-soniciso_v2026.11.03-all10-13-pro.elf",
