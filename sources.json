@@ -23,7 +23,7 @@
       "repo": "drakmor/ftpsrv",
       "asset": "^ftpsrv-ps5\\.elf$",
       "prerelease": true,
-      "tag_include": "-ng-stable$"
+      "tag_include": "^[0-9.]+-ng(-stable)?$"
     },
     {
       "id": "ps5-web-file-manager",
@@ -44,8 +44,9 @@
       "description": "Game-/Image-Mounting. Web-UI Port 10101, Config /data/shadowmount/config.ini",
       "type": "github",
       "repo": "drakmor/ShadowMountPlus",
-      "asset": "^shadowmountplus\\.elf$",
-      "prerelease": true
+      "asset": "(?i)^shadowmountplus(_.*)?\\.(elf|zip)$",
+      "prerelease": true,
+      "zip_member": "(?i)^shadowmountplus\\.elf$"
     },
     {
       "id": "nanodns",
