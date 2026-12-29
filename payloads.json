@@ -178,15 +178,15 @@
     {
       "id": "pkg-manager",
       "name": "Pkg Manager",
-      "filename": "pkg-manager_v1.5.1.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/pkg-manager_v1.5.1.elf",
-      "version": "v1.5.1",
+      "filename": "pkg-manager_v1.5.2.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/pkg-manager_v1.5.2.elf",
+      "version": "v1.5.2",
       "category": "PS5 Pkg Tool",
       "author": "itsPLK",
       "description": "PS5 PKG Manager",
-      "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
-      "source": "https://github.com/itsPLK/ps5-pkg-manager/releases/tag/v1.5.1",
-      "last_update": "2026-10-10"
+      "checksum": "ca0917b574e5ddf9bfc9569e4bbda982486bcb143dd3a0574daa859b555e67d4",
+      "source": "https://github.com/itsPLK/ps5-pkg-manager/releases/tag/v1.5.2",
+      "last_update": "2026-12-28"
     },
     {
       "id": "garlic-savemgr",
@@ -282,15 +282,15 @@
     {
       "id": "ps5upload",
       "name": "PS5Upload Helper",
-      "filename": "ps5upload_v14.0.14.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5upload_v14.0.14.elf",
-      "version": "v14.0.14",
+      "filename": "ps5upload_v14.0.15.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5upload_v14.0.15.elf",
+      "version": "v14.0.15",
       "category": "PS5 Utility",
       "author": "phantomptr",
       "description": "Helper fuer die PS5Upload-App (PC/Handy/Browser/Docker): Uploads, PKG-Install, Spieleverwaltung, Saves, Streaming. Port 9120.",
-      "checksum": "2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f",
-      "source": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.14",
-      "last_update": "2026-12-28"
+      "checksum": "2a550b9f2e798525a274ae69b7d5d6712d7688ff3fa2bcf2d84b14b83502ad0f",
+      "source": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.15",
+      "last_update": "2026-12-29"
     },
     {
       "id": "recompstore-installer",
@@ -319,15 +319,15 @@
     {
       "id": "webkit-autoloader-installer",
       "name": "Webkit-Autoloader-Installer",
-      "filename": "webkit-autoloader-installer_v0.9.0.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/webkit-autoloader-installer_v0.9.0.elf",
-      "version": "v0.9.0",
+      "filename": "webkit-autoloader-installer_v0.9.1.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/webkit-autoloader-installer_v0.9.1.elf",
+      "version": "v0.9.1",
       "category": "Ps5-Webkit-Autoloader",
       "author": "itsPLK",
       "description": "Installiert den WebKit Autoloader auf dem Homescreen",
-      "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
-      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/tag/v0.9.0",
-      "last_update": "2026-12-07"
+      "checksum": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904",
+      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/tag/v0.9.1",
+      "last_update": "2026-12-29"
     }
   ]
 }
