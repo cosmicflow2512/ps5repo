@@ -78,14 +78,14 @@
     {
       "id": "shadowmountplus",
       "name": "ShadowMountPlus",
-      "filename": "shadowmountplus_1.17beta13b.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/shadowmountplus_1.17beta13b.elf",
-      "version": "1.17beta13b",
+      "filename": "shadowmountplus_1.7beta14a.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/shadowmountplus_1.7beta14a.elf",
+      "version": "1.7beta14a",
       "category": "PS5 Game Dump",
       "author": "drakmor",
       "description": "Game-/Image-Mounting. Web-UI Port 10101, Config /data/shadowmount/config.ini",
-      "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
-      "source": "https://github.com/drakmor/ShadowMountPlus/releases/tag/1.17beta13b",
+      "checksum": "5972bb863c056cbc8f01631386c091057dfdf00f0fdef2f18d8953672cec5808",
+      "source": "https://github.com/drakmor/ShadowMountPlus/releases/tag/1.7beta14a",
       "last_update": "2026-12-23"
     },
     {
@@ -217,15 +217,15 @@
     {
       "id": "ftpsrv-drakmor",
       "name": "ftpsrv (drakmor)",
-      "filename": "ftpsrv-drakmor_1.16-ng-stable.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ftpsrv-drakmor_1.16-ng-stable.elf",
-      "version": "1.16-ng-stable",
+      "filename": "ftpsrv-drakmor_1.16.2-ng.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ftpsrv-drakmor_1.16.2-ng.elf",
+      "version": "1.16.2-ng",
       "category": "PS5 Server",
       "author": "drakmor",
       "description": "ftpsrv-Fork von drakmor: zusaetzlich SITE CHMOD/COPY/MOVE/SYMLINK, rekursive Groesse/Loeschen, AVBL/XQUOTA, AUTHID, virtuelles /proc. Port 2121. Nicht zusammen mit ftpsrv (Original) starten.",
-      "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32",
-      "source": "https://github.com/drakmor/ftpsrv/releases/tag/1.16-ng-stable",
-      "last_update": "2026-09-20"
+      "checksum": "284783dbf014235c44904ed83a2900398576191ce49dc2ccdc258d802a35a673",
+      "source": "https://github.com/drakmor/ftpsrv/releases/tag/1.16.2-ng",
+      "last_update": "2026-12-24"
     },
     {
       "id": "prosperosunshine",
