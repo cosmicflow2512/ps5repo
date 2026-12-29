@@ -217,15 +217,15 @@
     {
       "id": "prosperosunshine",
       "name": "ProsperoSunshine",
-      "filename": "prosperosunshine_v0.9.4.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/prosperosunshine_v0.9.4.elf",
-      "version": "v0.9.4",
+      "filename": "prosperosunshine_v1.0.0.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/prosperosunshine_v1.0.0.elf",
+      "version": "v1.0.0",
       "category": "PS5 Streaming",
       "author": "Darkatek7",
       "description": "Sunshine-kompatibler Moonlight-Streaming-Host (Video, Audio, Controller, Maus/Tastatur). State in /data/prosperosunshine/. Nicht doppelt mit der PPSA47989-App starten.",
-      "checksum": "03e2de13b59fb7f845e3344e90757a96df6dc851b7261eb952dfcb0166807bfa",
-      "source": "https://github.com/Darkatek7/ProsperoSunshine/releases/tag/v0.9.4",
-      "last_update": "2026-12-12"
+      "checksum": "b0a50ad7f43cb6d19ac2c11f7990c24b22f5a4bc0df274310991351f490cac00",
+      "source": "https://github.com/Darkatek7/ProsperoSunshine/releases/tag/v1.0.0",
+      "last_update": "2026-12-29"
     },
     {
       "id": "bluev",
@@ -269,14 +269,14 @@
     {
       "id": "ps5upload",
       "name": "PS5Upload Helper",
-      "filename": "ps5upload_v14.0.15.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5upload_v14.0.15.elf",
-      "version": "v14.0.15",
+      "filename": "ps5upload_v14.0.17.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5upload_v14.0.17.elf",
+      "version": "v14.0.17",
       "category": "PS5 Utility",
       "author": "phantomptr",
       "description": "Helper fuer die PS5Upload-App (PC/Handy/Browser/Docker): Uploads, PKG-Install, Spieleverwaltung, Saves, Streaming. Port 9120.",
-      "checksum": "2a550b9f2e798525a274ae69b7d5d6712d7688ff3fa2bcf2d84b14b83502ad0f",
-      "source": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.15",
+      "checksum": "820fba26c23a44b8e7983f9f82b63ea180c23d7c75f8d80ed0b37a2203034efd",
+      "source": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.17",
       "last_update": "2026-12-29"
     },
     {
