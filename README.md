@@ -38,7 +38,6 @@ Eintrag in `sources.json` ergänzen und committen, der Workflow läuft dann auto
 | PS5 Linux Loader (offiziell) | [ps5-linux/ps5-linux-loader](https://github.com/ps5-linux/ps5-linux-loader) |
 | PS5 Linux Loader (offiziell, main) | Build aus [ps5-linux/ps5-linux-loader](https://github.com/ps5-linux/ps5-linux-loader) main, bei jedem neuen Commit |
 | PS5 Linux Loader (prooffsets) | manuell (Test-Build mit Pro-Offsets) |
-| PS5 Linux Loader (SonicIso) | [soniciso1/ps5-linux-loader](https://github.com/soniciso1/ps5-linux-loader) |
 | Elf Arsenal | [soniciso/elf-arsenal](https://git.etawen.dev/soniciso/elf-arsenal) (Forgejo) |
 | Kstuff 1.15 Dr Test | manuell (Test-Build drakmor) |
 | PS5 FGNG (vorher MVFG) | [Swordpdf/ps5-fgng](https://github.com/Swordpdf/ps5-fgng) |
