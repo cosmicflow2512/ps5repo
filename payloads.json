@@ -269,15 +269,15 @@
     {
       "id": "ps5upload",
       "name": "PS5Upload Helper",
-      "filename": "ps5upload_v14.0.20.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5upload_v14.0.20.elf",
-      "version": "v14.0.20",
+      "filename": "ps5upload_v14.0.21.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5upload_v14.0.21.elf",
+      "version": "v14.0.21",
       "category": "PS5 Utility",
       "author": "phantomptr",
       "description": "Helper fuer die PS5Upload-App (PC/Handy/Browser/Docker): Uploads, PKG-Install, Spieleverwaltung, Saves, Streaming. Port 9120.",
-      "checksum": "d9efdabdc67588c9b36e39859689a1963049617b3e25e66e797c536fe7b75b71",
-      "source": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.20",
-      "last_update": "2026-12-30"
+      "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4",
+      "source": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.21",
+      "last_update": "2026-12-31"
     },
     {
       "id": "recompstore-installer",
