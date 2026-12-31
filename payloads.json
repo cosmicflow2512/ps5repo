@@ -152,15 +152,15 @@
     {
       "id": "bazzite-bootc-loader",
       "name": "PS5 Linux Loader (ps5-bazzite-deck)",
-      "filename": "bazzite-bootc-loader_v3.6.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/bazzite-bootc-loader_v3.6.elf",
-      "version": "v3.6",
+      "filename": "bazzite-bootc-loader_v3.6.1.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/bazzite-bootc-loader_v3.6.1.elf",
+      "version": "v3.6.1",
       "category": "PS5 Linux",
       "author": "VivaLaVent",
       "description": "bazzite-bootc-loader aus VivaLaVent/ps5-bazzite-deck: soniciso1-Loader (gepinnter Commit) + eigene Patches (Viola/WLAN/BT-Dumps direkt in die initrd, Boot-Dateien auch aus /data/PS5/Linux, BT-Pairing-Export). Neuestes Release inkl. Pre-Releases. Passend zu den ps5-bazzite-deck-Images.",
       "checksum": "ece2878e37949cb0c4a4f8b99efa83f5695429634e3e68d3830b98b587320bac",
-      "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/tag/v3.6",
-      "last_update": "2026-12-30"
+      "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/tag/v3.6.1",
+      "last_update": "2026-12-31"
     },
     {
       "id": "pkg-manager",
@@ -269,14 +269,14 @@
     {
       "id": "ps5upload",
       "name": "PS5Upload Helper",
-      "filename": "ps5upload_v14.0.21.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5upload_v14.0.21.elf",
-      "version": "v14.0.21",
+      "filename": "ps5upload_v14.0.22.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5upload_v14.0.22.elf",
+      "version": "v14.0.22",
       "category": "PS5 Utility",
       "author": "phantomptr",
       "description": "Helper fuer die PS5Upload-App (PC/Handy/Browser/Docker): Uploads, PKG-Install, Spieleverwaltung, Saves, Streaming. Port 9120.",
-      "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4",
-      "source": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.21",
+      "checksum": "f86e3c8f85964f105003bba343457b43890cb2ed99760a65c52ebf49049a49cb",
+      "source": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.22",
       "last_update": "2026-12-31"
     },
     {
