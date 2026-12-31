@@ -1,9 +1,9 @@
 {
   "ps5-linux-loader-main": {
-    "sha": "18933307a0ef7a1c8f3f667532083c61adf0f0e1",
-    "version": "main-20261227-1893330",
-    "file": "ps5-linux-loader-main_main-20261227-1893330.elf",
-    "date": "2026-12-27",
-    "source": "https://github.com/ps5-linux/ps5-linux-loader/commit/18933307a0ef7a1c8f3f667532083c61adf0f0e1"
+    "sha": "50316b8e3e3f04f4659f827852cdd648f8c7ff2d",
+    "version": "main-20261230-50316b8",
+    "file": "ps5-linux-loader-main_main-20261230-50316b8.elf",
+    "date": "2026-12-30",
+    "source": "https://github.com/ps5-linux/ps5-linux-loader/commit/50316b8e3e3f04f4659f827852cdd648f8c7ff2d"
   }
 }
