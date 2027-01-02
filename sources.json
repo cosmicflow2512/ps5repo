@@ -230,7 +230,7 @@
       "name": "Kstuff-NG",
       "category": "PS5 Kernel",
       "author": "EchoStretch",
-      "description": "Kstuff-NG (Nachfolger kstuff-lite): fself/fpkg-Support FW 1.00-13.60, integrierter FPKG-Support 12.00-13.60 (drakmor/AsakuraFuuko). Beta. Nur ein kstuff gleichzeitig laden.",
+      "description": "Kstuff-NG (Nachfolger kstuff-lite): FSELF- und FPKG-Support. Seit v1.07 eine Datei fuer FW 1.00-14.42, Firmware wird selbst erkannt. Nur ein kstuff gleichzeitig laden.",
       "type": "github",
       "repo": "EchoStretch/kstuff-ng",
       "asset": "^kstuff\\.elf$",
@@ -241,7 +241,7 @@
       "name": "Kstuff-NG 1.05 (stabil, fest)",
       "category": "PS5 Kernel",
       "author": "EchoStretch",
-      "description": "Feste Version v1.05 zum Zurueckwechseln, falls v1.06 Probleme macht. FW 13.60 und darunter. Wird nicht automatisch aktualisiert. Nur ein kstuff gleichzeitig laden.",
+      "description": "Feste Version v1.05 zum Zurueckwechseln, falls neuere Versionen Probleme machen. FW 13.60 und darunter. Wird nicht automatisch aktualisiert. Nur ein kstuff gleichzeitig laden.",
       "type": "manual",
       "file": "kstuff-ng-1.05.elf",
       "version": "v1.05"
