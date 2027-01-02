@@ -45,6 +45,7 @@ Eintrag in `sources.json` ergänzen und committen, der Workflow läuft dann auto
 | PS5 TabShifter | [xvvulcanvx/PS5-TabShifter](https://github.com/xvvulcanvx/PS5-TabShifter) |
 | RecompStore Installer | [elripalda/RecompStore](https://github.com/elripalda/RecompStore) |
 | PS5Upload Helper | [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) |
+| Kstuff-NG P2K (Fork) | [Pharaoh2k/kstuff-ng-p2k](https://github.com/Pharaoh2k/kstuff-ng-p2k) |
 | BlueV | [0xZ3n0x/BlueV](https://github.com/0xZ3n0x/BlueV) |
 | Kstuff-NG | [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) |
 | ghost-toothAPI | manuell (Forum-Release StonedModder) |

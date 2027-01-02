@@ -247,6 +247,17 @@
       "version": "v1.05"
     },
     {
+      "id": "kstuff-ng-p2k",
+      "name": "Kstuff-NG P2K (Fork)",
+      "category": "PS5 Kernel",
+      "author": "Pharaoh2k",
+      "description": "Fork von Kstuff-NG mit zusaetzlichen FPKG-, Ruhemodus- und Stabilitaetsfixes. Eine Datei fuer FW 1.00-14.42. Nur ein kstuff gleichzeitig laden.",
+      "type": "github",
+      "repo": "Pharaoh2k/kstuff-ng-p2k",
+      "asset": "^kstuff-ng-p2k-[0-9.]+\\.elf$",
+      "prerelease": false
+    },
+    {
       "id": "kstuff-dr-test",
       "name": "Kstuff 1.15 Dr Test",
       "category": "PS5 Beta",
