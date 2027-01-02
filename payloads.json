@@ -26,28 +26,28 @@
     {
       "id": "ps5-fgng",
       "name": "PS5 FGNG (Frame Generation)",
-      "filename": "ps5-fgng_v1.0.1.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-fgng_v1.0.1.elf",
-      "version": "v1.0.1",
+      "filename": "ps5-fgng_v1.0.2.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-fgng_v1.0.2.elf",
+      "version": "v1.0.2",
       "category": "PS5 Beta",
       "author": "Swordpdf",
       "description": "Nachfolger von ps5-mvfg: Frame Generation MOTION/FSR3, PS5 und PS5 Pro. Menue: Pause > Settings > FGNG Settings. Nicht zusammen mit ps5-mvfg oder der LSFG4-Variante.",
-      "checksum": "b0c908816b1eb69a176b6e890b55debd07c4fa62d721468c072d7680b0b4ff22",
-      "source": "https://github.com/Swordpdf/ps5-fgng/releases/tag/v1.0.1",
-      "last_update": "2026-12-31"
+      "checksum": "1fb5ae5dac82777bfd4d4514d216dad17026e6695a8d47f63412e0585f089f84",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases/tag/v1.0.2",
+      "last_update": "2027-01-02"
     },
     {
       "id": "ps5-fgng-lsfg4",
       "name": "PS5 FGNG LSFG4",
-      "filename": "ps5-fgng-lsfg4_v1.0.1.elf",
-      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-fgng-lsfg4_v1.0.1.elf",
-      "version": "v1.0.1",
+      "filename": "ps5-fgng-lsfg4_v1.0.2.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/ps5-fgng-lsfg4_v1.0.2.elf",
+      "version": "v1.0.2",
       "category": "PS5 Beta",
       "author": "Swordpdf",
       "description": "FGNG mit Lossless Scaling LSFG 4.0 statt MOTION, nur 4K-Ausgabe. Benoetigt selbst erstelltes Pack /data/ps5-fg-ng/lsfg4.ngp (Kit im Release).",
-      "checksum": "440004e937162c1edb1bcedadbc02d8006fed1320362539565e9eb4f8f8f025a",
-      "source": "https://github.com/Swordpdf/ps5-fgng/releases/tag/v1.0.1",
-      "last_update": "2026-12-31"
+      "checksum": "b249f126dc2ca765aa8518e407410fa9e593c4c1f0fc618804f2d5f981f5316b",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases/tag/v1.0.2",
+      "last_update": "2027-01-02"
     },
     {
       "id": "nanodns",
