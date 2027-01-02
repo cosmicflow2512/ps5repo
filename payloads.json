@@ -113,6 +113,19 @@
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf"
     },
     {
+      "id": "kstuff-ng-p2k",
+      "name": "Kstuff-NG P2K (Fork)",
+      "filename": "kstuff-ng-p2k_v1.06-p2k.5.elf",
+      "url": "https://raw.githubusercontent.com/cosmicflow2512/ps5repo/main/payloads/kstuff-ng-p2k_v1.06-p2k.5.elf",
+      "version": "v1.06-p2k.5",
+      "category": "PS5 Kernel",
+      "author": "Pharaoh2k",
+      "description": "Fork von Kstuff-NG mit zusaetzlichen FPKG-, Ruhemodus- und Stabilitaetsfixes. Eine Datei fuer FW 1.00-14.42. Nur ein kstuff gleichzeitig laden.",
+      "checksum": "525a4442100db8cf5ff9b1b32470554d205b5510a7243d945cffb85f3282281b",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/tag/v1.06-p2k.5",
+      "last_update": "2027-01-01"
+    },
+    {
       "id": "ps5-linux-loader",
       "name": "PS5 Linux Loader (offiziell)",
       "filename": "ps5-linux-loader_v2.6.elf",
